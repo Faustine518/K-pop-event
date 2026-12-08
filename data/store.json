@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:55:21.964Z",
+  "updatedAt": "2026-12-08T14:09:07.534Z",
   "events": [
     {
       "id": "seoul-autumn-festa-2026",
@@ -213,7 +213,7 @@
       "sourceUrl": "https://xikers.bstage.in/surveys/6ae95a430344b73bf3ec3e5c",
       "sourceName": "xikers 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-08T02:55:23.067Z",
+      "sourceLastCheckedAt": "2026-12-08T14:09:08.439Z",
       "sourceReachable": true
     },
     {
@@ -232,7 +232,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.056Z",
-      "sourceLastCheckedAt": "2026-12-08T02:55:23.067Z",
+      "sourceLastCheckedAt": "2026-12-08T14:09:08.439Z",
       "sourceReachable": true
     },
     {
@@ -267,7 +267,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-08T02:55:23.067Z",
+      "sourceLastCheckedAt": "2026-12-08T14:09:08.439Z",
       "sourceReachable": true
     },
     {
@@ -303,7 +303,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-08T02:55:23.067Z",
+      "sourceLastCheckedAt": "2026-12-08T14:09:08.439Z",
       "sourceReachable": true
     },
     {
@@ -322,7 +322,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-08T02:55:23.067Z",
+      "sourceLastCheckedAt": "2026-12-08T14:09:08.439Z",
       "sourceReachable": true
     },
     {
@@ -342,7 +342,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-08T02:55:23.067Z",
+      "sourceLastCheckedAt": "2026-12-08T14:09:08.439Z",
       "sourceReachable": true
     },
     {
@@ -361,7 +361,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-08T02:55:23.067Z",
+      "sourceLastCheckedAt": "2026-12-08T14:09:08.439Z",
       "sourceReachable": true
     },
     {
@@ -380,7 +380,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-08T02:55:23.067Z",
+      "sourceLastCheckedAt": "2026-12-08T14:09:08.439Z",
       "sourceReachable": true
     },
     {
@@ -399,7 +399,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/surveys/6ae88910c9ba517bd4fd462c",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-08T02:55:23.067Z",
+      "sourceLastCheckedAt": "2026-12-08T14:09:08.439Z",
       "sourceReachable": true
     },
     {
@@ -2311,6 +2311,16 @@
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/enhypen-2026-11"
     },
     {
+      "id": "release-chuu-christmas-tree",
+      "date": "2026-12-08",
+      "artist": "CHUU",
+      "release": "Christmas Tree",
+      "type": "发行",
+      "artistKind": "solo",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/chuu-christmas-tree"
+    },
+    {
       "id": "release-nmixx-2026-dec-japan-best-album",
       "date": "2026-12-09",
       "artist": "NMIXX",
@@ -2319,6 +2329,16 @@
       "artistKind": "group",
       "status": "confirmed",
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/nmixx-2026-dec-japan-best-album"
+    },
+    {
+      "id": "release-n-flying-snowball-winter-single",
+      "date": "2026-12-14",
+      "artist": "N.Flying",
+      "release": "스노우볼",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/n-flying-snowball-winter-single"
     }
   ],
   "candidates": [],
@@ -2337,12 +2357,19 @@
   "coverage": {
     "year": 2026,
     "months": 12,
-    "releaseCount": 174,
+    "releaseCount": 176,
     "activityCount": 25,
     "source": "K-pop Today 结构化条目",
     "scopeNote": "公开来源无法保证覆盖需要登录的 Weverse、Fan Cafe、X 预录与站台公告"
   },
   "runs": [
+    {
+      "at": "2026-12-08T14:09:07.534Z",
+      "ok": true,
+      "added": 191,
+      "changed": 0,
+      "errors": []
+    },
     {
       "at": "2026-12-08T02:55:21.964Z",
       "ok": true,
@@ -2541,13 +2568,6 @@
     },
     {
       "at": "2026-11-26T12:47:21.250Z",
-      "ok": true,
-      "added": 189,
-      "changed": 0,
-      "errors": []
-    },
-    {
-      "at": "2026-11-26T03:11:42.245Z",
       "ok": true,
       "added": 189,
       "changed": 0,

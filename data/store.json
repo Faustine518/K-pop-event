@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:32:39.303Z",
+  "updatedAt": "2026-12-10T03:43:51.323Z",
   "events": [
     {
       "id": "seoul-autumn-festa-2026",
@@ -213,7 +213,7 @@
       "sourceUrl": "https://xikers.bstage.in/surveys/6ae95a430344b73bf3ec3e5c",
       "sourceName": "xikers 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-09T12:32:40.301Z",
+      "sourceLastCheckedAt": "2026-12-10T03:43:52.014Z",
       "sourceReachable": true
     },
     {
@@ -232,7 +232,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.056Z",
-      "sourceLastCheckedAt": "2026-12-09T12:32:40.301Z",
+      "sourceLastCheckedAt": "2026-12-10T03:43:52.014Z",
       "sourceReachable": true
     },
     {
@@ -267,7 +267,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-09T12:32:40.301Z",
+      "sourceLastCheckedAt": "2026-12-10T03:43:52.014Z",
       "sourceReachable": true
     },
     {
@@ -303,7 +303,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-09T12:32:40.301Z",
+      "sourceLastCheckedAt": "2026-12-10T03:43:52.014Z",
       "sourceReachable": true
     },
     {
@@ -322,7 +322,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-09T12:32:40.301Z",
+      "sourceLastCheckedAt": "2026-12-10T03:43:52.014Z",
       "sourceReachable": true
     },
     {
@@ -342,7 +342,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-09T12:32:40.301Z",
+      "sourceLastCheckedAt": "2026-12-10T03:43:52.014Z",
       "sourceReachable": true
     },
     {
@@ -361,7 +361,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-09T12:32:40.301Z",
+      "sourceLastCheckedAt": "2026-12-10T03:43:52.014Z",
       "sourceReachable": true
     },
     {
@@ -380,7 +380,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-09T12:32:40.301Z",
+      "sourceLastCheckedAt": "2026-12-10T03:43:52.014Z",
       "sourceReachable": true
     },
     {
@@ -399,7 +399,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/surveys/6ae88910c9ba517bd4fd462c",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-09T12:32:40.301Z",
+      "sourceLastCheckedAt": "2026-12-10T03:43:52.014Z",
       "sourceReachable": true
     },
     {
@@ -2331,6 +2331,26 @@
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/nmixx-2026-dec-japan-best-album"
     },
     {
+      "id": "release-lightsum-merry-kiss-kr",
+      "date": "2026-12-10",
+      "artist": "LIGHTSUM",
+      "release": "Merry Kiss (KR ver.)",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/lightsum-merry-kiss-kr"
+    },
+    {
+      "id": "release-soyeon-quit-japanese-ver",
+      "date": "2026-12-11",
+      "artist": "田小娟",
+      "release": "퇴사할게여 (Japanese ver.)",
+      "type": "发行",
+      "artistKind": "solo",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/soyeon-quit-japanese-ver"
+    },
+    {
       "id": "release-n-flying-snowball-winter-single",
       "date": "2026-12-14",
       "artist": "N.Flying",
@@ -2357,12 +2377,19 @@
   "coverage": {
     "year": 2026,
     "months": 12,
-    "releaseCount": 176,
+    "releaseCount": 178,
     "activityCount": 25,
     "source": "K-pop Today 结构化条目",
     "scopeNote": "公开来源无法保证覆盖需要登录的 Weverse、Fan Cafe、X 预录与站台公告"
   },
   "runs": [
+    {
+      "at": "2026-12-10T03:43:51.323Z",
+      "ok": true,
+      "added": 193,
+      "changed": 0,
+      "errors": []
+    },
     {
       "at": "2026-12-09T12:32:39.303Z",
       "ok": true,
@@ -2561,13 +2588,6 @@
     },
     {
       "at": "2026-11-27T14:12:08.233Z",
-      "ok": true,
-      "added": 189,
-      "changed": 0,
-      "errors": []
-    },
-    {
-      "at": "2026-11-27T04:19:36.545Z",
       "ok": true,
       "added": 189,
       "changed": 0,

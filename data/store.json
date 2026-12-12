@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:40:42.954Z",
+  "updatedAt": "2026-12-12T02:54:42.397Z",
   "events": [
     {
       "id": "seoul-autumn-festa-2026",
@@ -213,7 +213,7 @@
       "sourceUrl": "https://xikers.bstage.in/surveys/6ae95a430344b73bf3ec3e5c",
       "sourceName": "xikers 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-11T09:40:44.038Z",
+      "sourceLastCheckedAt": "2026-12-12T02:54:43.319Z",
       "sourceReachable": true
     },
     {
@@ -232,7 +232,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.056Z",
-      "sourceLastCheckedAt": "2026-12-11T09:40:44.038Z",
+      "sourceLastCheckedAt": "2026-12-12T02:54:43.319Z",
       "sourceReachable": true
     },
     {
@@ -267,7 +267,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-11T09:40:44.038Z",
+      "sourceLastCheckedAt": "2026-12-12T02:54:43.319Z",
       "sourceReachable": true
     },
     {
@@ -303,7 +303,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-11T09:40:44.038Z",
+      "sourceLastCheckedAt": "2026-12-12T02:54:43.319Z",
       "sourceReachable": true
     },
     {
@@ -322,7 +322,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-11T09:40:44.038Z",
+      "sourceLastCheckedAt": "2026-12-12T02:54:43.319Z",
       "sourceReachable": true
     },
     {
@@ -342,7 +342,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-11T09:40:44.038Z",
+      "sourceLastCheckedAt": "2026-12-12T02:54:43.319Z",
       "sourceReachable": true
     },
     {
@@ -361,7 +361,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-11T09:40:44.038Z",
+      "sourceLastCheckedAt": "2026-12-12T02:54:43.319Z",
       "sourceReachable": true
     },
     {
@@ -380,7 +380,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-11T09:40:44.038Z",
+      "sourceLastCheckedAt": "2026-12-12T02:54:43.319Z",
       "sourceReachable": true
     },
     {
@@ -399,7 +399,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/surveys/6ae88910c9ba517bd4fd462c",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-11T09:40:44.038Z",
+      "sourceLastCheckedAt": "2026-12-12T02:54:43.319Z",
       "sourceReachable": true
     },
     {
@@ -563,6 +563,38 @@
       "sourceName": "K-pop Today 条目（含来源）"
     },
     {
+      "id": "event-jin-jin-gyeong-2026-seoul-concert-cheonnune-其他",
+      "date": "2026-12-19",
+      "endDate": "2026-12-20",
+      "artists": [
+        "JIN JIN GYEONG"
+      ],
+      "title": "JIN JIN GYEONG 首场首尔演唱会《初见》",
+      "type": "其他",
+      "venue": "白岩艺术厅（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/jin-jin-gyeong-2026-seoul-concert-cheonnune",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-bang-minah-2026-fanmeeting-minah-bang-其他",
+      "date": "2026-12-23",
+      "endDate": "2026-12-23",
+      "artists": [
+        "BANG MINAH"
+      ],
+      "title": "BANG MINAH 首次单独粉丝见面会〈Minah Bang〉",
+      "type": "其他",
+      "venue": "Gurumare Theater（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/bang-minah-2026-fanmeeting-minah-bang",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
       "id": "event-n-flying-2026-live-once-upon-a-snowball-其他",
       "date": "2026-12-24",
       "endDate": "2026-12-26",
@@ -576,6 +608,22 @@
       "participation": "预约、购票或参与条件请查看原公告",
       "status": "confirmed",
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/n-flying-2026-live-once-upon-a-snowball",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-hyesungkook-2026-fanmeeting-merry-moment-其他",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
+      "artists": [
+        "HYESUNG X SUNGKOOK"
+      ],
+      "title": "HYESUNG X SUNGKOOK HYESUNGKOOK : MERRY MOMENT",
+      "type": "其他",
+      "venue": "ILLUSTAR STAGE（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/hyesungkook-2026-fanmeeting-merry-moment",
       "sourceName": "K-pop Today 条目（含来源）"
     }
   ],
@@ -2359,6 +2407,16 @@
       "artistKind": "group",
       "status": "confirmed",
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/n-flying-snowball-winter-single"
+    },
+    {
+      "id": "release-kim-gun-mo-solpamiredo-sirasol",
+      "date": "2026-12-15",
+      "artist": "KIM GUN MO",
+      "release": "솔파미레도시라솔",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kim-gun-mo-solpamiredo-sirasol"
     }
   ],
   "candidates": [],
@@ -2377,12 +2435,19 @@
   "coverage": {
     "year": 2026,
     "months": 12,
-    "releaseCount": 178,
-    "activityCount": 25,
+    "releaseCount": 179,
+    "activityCount": 28,
     "source": "K-pop Today 结构化条目",
     "scopeNote": "公开来源无法保证覆盖需要登录的 Weverse、Fan Cafe、X 预录与站台公告"
   },
   "runs": [
+    {
+      "at": "2026-12-12T02:54:42.397Z",
+      "ok": true,
+      "added": 197,
+      "changed": 0,
+      "errors": []
+    },
     {
       "at": "2026-12-11T09:40:42.954Z",
       "ok": true,
@@ -2581,13 +2646,6 @@
     },
     {
       "at": "2026-11-28T13:29:28.447Z",
-      "ok": true,
-      "added": 189,
-      "changed": 0,
-      "errors": []
-    },
-    {
-      "at": "2026-11-28T04:19:50.715Z",
       "ok": true,
       "added": 189,
       "changed": 0,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:56:04.456Z",
+  "updatedAt": "2026-12-13T07:28:49.682Z",
   "events": [
     {
       "id": "seoul-autumn-festa-2026",
@@ -213,7 +213,7 @@
       "sourceUrl": "https://xikers.bstage.in/surveys/6ae95a430344b73bf3ec3e5c",
       "sourceName": "xikers 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-12T17:56:05.296Z",
+      "sourceLastCheckedAt": "2026-12-13T07:28:50.891Z",
       "sourceReachable": true
     },
     {
@@ -232,7 +232,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.056Z",
-      "sourceLastCheckedAt": "2026-12-12T17:56:05.296Z",
+      "sourceLastCheckedAt": "2026-12-13T07:28:50.891Z",
       "sourceReachable": true
     },
     {
@@ -267,7 +267,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-12T17:56:05.296Z",
+      "sourceLastCheckedAt": "2026-12-13T07:28:50.891Z",
       "sourceReachable": true
     },
     {
@@ -303,7 +303,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-12T17:56:05.296Z",
+      "sourceLastCheckedAt": "2026-12-13T07:28:50.891Z",
       "sourceReachable": true
     },
     {
@@ -322,7 +322,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-12T17:56:05.296Z",
+      "sourceLastCheckedAt": "2026-12-13T07:28:50.891Z",
       "sourceReachable": true
     },
     {
@@ -342,7 +342,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-12T17:56:05.296Z",
+      "sourceLastCheckedAt": "2026-12-13T07:28:50.891Z",
       "sourceReachable": true
     },
     {
@@ -361,7 +361,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-12T17:56:05.296Z",
+      "sourceLastCheckedAt": "2026-12-13T07:28:50.891Z",
       "sourceReachable": true
     },
     {
@@ -380,7 +380,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-12T17:56:05.296Z",
+      "sourceLastCheckedAt": "2026-12-13T07:28:50.891Z",
       "sourceReachable": true
     },
     {
@@ -399,7 +399,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/surveys/6ae88910c9ba517bd4fd462c",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-12T17:56:05.296Z",
+      "sourceLastCheckedAt": "2026-12-13T07:28:50.891Z",
       "sourceReachable": true
     },
     {
@@ -579,6 +579,22 @@
       "sourceName": "K-pop Today 条目（含来源）"
     },
     {
+      "id": "event-idntt-2026-christmas-fan-meeting-其他",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
+      "artists": [
+        "idntt"
+      ],
+      "title": "idntt 2026 idntt Christmas Fan Meeting 〈크리스마스 단합대회〉 (圣诞团结大会)",
+      "type": "其他",
+      "venue": "梨花女子大学 ECC 三星厅（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/idntt-2026-christmas-fan-meeting",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
       "id": "event-bang-minah-2026-fanmeeting-minah-bang-其他",
       "date": "2026-12-23",
       "endDate": "2026-12-23",
@@ -611,6 +627,22 @@
       "sourceName": "K-pop Today 条目（含来源）"
     },
     {
+      "id": "event-yoo-hui-do-2026-fan-meeting-how-have-you-been-其他",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "artists": [
+        "YOO HEEDO"
+      ],
+      "title": "YOO HEEDO YOO HEEDO FAN MEETING 〈How Have You Been〉",
+      "type": "其他",
+      "venue": "Alive Hall（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/yoo-hui-do-2026-fan-meeting-how-have-you-been",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
       "id": "event-hyesungkook-2026-fanmeeting-merry-moment-其他",
       "date": "2026-12-27",
       "endDate": "2026-12-27",
@@ -624,6 +656,22 @@
       "participation": "预约、购票或参与条件请查看原公告",
       "status": "confirmed",
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/hyesungkook-2026-fanmeeting-merry-moment",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-nowz-1000days-fanmeeting-其他",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
+      "artists": [
+        "NOWZ"
+      ],
+      "title": "NOWZ NOWZ 2026年终聚会 — 入职1000天年末结算",
+      "type": "其他",
+      "venue": "Ilchi Art Hall（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/nowz-1000days-fanmeeting",
       "sourceName": "K-pop Today 条目（含来源）"
     }
   ],
@@ -2399,6 +2447,16 @@
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/soyeon-quit-japanese-ver"
     },
     {
+      "id": "release-yook-sung-jae-balgeoleum",
+      "date": "2026-12-13",
+      "artist": "YOOK SUNGJAE",
+      "release": "발걸음",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/yook-sung-jae-balgeoleum"
+    },
+    {
       "id": "release-n-flying-snowball-winter-single",
       "date": "2026-12-14",
       "artist": "N.Flying",
@@ -2409,6 +2467,26 @@
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/n-flying-snowball-winter-single"
     },
     {
+      "id": "release-kim-jiwoong-noise-in-blue",
+      "date": "2026-12-14",
+      "artist": "KIM JI WOONG",
+      "release": "NOISE IN BLUE",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kim-jiwoong-noise-in-blue"
+    },
+    {
+      "id": "release-jeonghan-yamada-ryosuke-afterglow",
+      "date": "2026-12-14",
+      "artist": "JEONGHAN X RYOSUKE YAMADA",
+      "release": "Afterglow",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/jeonghan-yamada-ryosuke-afterglow"
+    },
+    {
       "id": "release-kim-gun-mo-solpamiredo-sirasol",
       "date": "2026-12-15",
       "artist": "KIM GUN MO",
@@ -2417,6 +2495,26 @@
       "artistKind": "group",
       "status": "confirmed",
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/kim-gun-mo-solpamiredo-sirasol"
+    },
+    {
+      "id": "release-moonbyul-bday-record-1222",
+      "date": "2026-12-22",
+      "artist": "玟星",
+      "release": "BDAY RECORD : 1222",
+      "type": "发行",
+      "artistKind": "solo",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/moonbyul-bday-record-1222"
+    },
+    {
+      "id": "release-itzy-japan-premium-best-all-in",
+      "date": "2026-12-22",
+      "artist": "ITZY",
+      "release": "ALL IN",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/itzy-japan-premium-best-all-in"
     }
   ],
   "candidates": [],
@@ -2435,12 +2533,19 @@
   "coverage": {
     "year": 2026,
     "months": 12,
-    "releaseCount": 179,
-    "activityCount": 28,
+    "releaseCount": 184,
+    "activityCount": 31,
     "source": "K-pop Today 结构化条目",
     "scopeNote": "公开来源无法保证覆盖需要登录的 Weverse、Fan Cafe、X 预录与站台公告"
   },
   "runs": [
+    {
+      "at": "2026-12-13T07:28:49.682Z",
+      "ok": true,
+      "added": 205,
+      "changed": 0,
+      "errors": []
+    },
     {
       "at": "2026-12-12T17:56:04.456Z",
       "ok": true,
@@ -2639,13 +2744,6 @@
     },
     {
       "at": "2026-11-29T02:32:01.024Z",
-      "ok": true,
-      "added": 189,
-      "changed": 0,
-      "errors": []
-    },
-    {
-      "at": "2026-11-28T21:16:28.271Z",
       "ok": true,
       "added": 189,
       "changed": 0,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:41:00.283Z",
+  "updatedAt": "2026-12-17T02:52:23.282Z",
   "events": [
     {
       "id": "seoul-autumn-festa-2026",
@@ -213,7 +213,7 @@
       "sourceUrl": "https://xikers.bstage.in/surveys/6ae95a430344b73bf3ec3e5c",
       "sourceName": "xikers 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-16T22:41:01.298Z",
+      "sourceLastCheckedAt": "2026-12-17T02:52:24.193Z",
       "sourceReachable": true
     },
     {
@@ -232,7 +232,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.056Z",
-      "sourceLastCheckedAt": "2026-12-16T22:41:01.298Z",
+      "sourceLastCheckedAt": "2026-12-17T02:52:24.193Z",
       "sourceReachable": true
     },
     {
@@ -267,7 +267,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-16T22:41:01.298Z",
+      "sourceLastCheckedAt": "2026-12-17T02:52:24.193Z",
       "sourceReachable": true
     },
     {
@@ -303,7 +303,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-16T22:41:01.298Z",
+      "sourceLastCheckedAt": "2026-12-17T02:52:24.193Z",
       "sourceReachable": true
     },
     {
@@ -322,7 +322,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-16T22:41:01.298Z",
+      "sourceLastCheckedAt": "2026-12-17T02:52:24.193Z",
       "sourceReachable": true
     },
     {
@@ -342,7 +342,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-16T22:41:01.298Z",
+      "sourceLastCheckedAt": "2026-12-17T02:52:24.193Z",
       "sourceReachable": true
     },
     {
@@ -361,7 +361,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-16T22:41:01.298Z",
+      "sourceLastCheckedAt": "2026-12-17T02:52:24.193Z",
       "sourceReachable": true
     },
     {
@@ -380,7 +380,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-16T22:41:01.298Z",
+      "sourceLastCheckedAt": "2026-12-17T02:52:24.193Z",
       "sourceReachable": true
     },
     {
@@ -399,7 +399,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/surveys/6ae88910c9ba517bd4fd462c",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-16T22:41:01.298Z",
+      "sourceLastCheckedAt": "2026-12-17T02:52:24.193Z",
       "sourceReachable": true
     },
     {
@@ -2525,6 +2525,16 @@
       "artistKind": "group",
       "status": "confirmed",
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/itzy-japan-premium-best-all-in"
+    },
+    {
+      "id": "release-bae-jin-young-single-26",
+      "date": "2026-12-29",
+      "artist": "BAE JIN YOUNG",
+      "release": "26",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/bae-jin-young-single-26"
     }
   ],
   "candidates": [],
@@ -2543,12 +2553,19 @@
   "coverage": {
     "year": 2026,
     "months": 12,
-    "releaseCount": 185,
+    "releaseCount": 186,
     "activityCount": 31,
     "source": "K-pop Today 结构化条目",
     "scopeNote": "公开来源无法保证覆盖需要登录的 Weverse、Fan Cafe、X 预录与站台公告"
   },
   "runs": [
+    {
+      "at": "2026-12-17T02:52:23.282Z",
+      "ok": true,
+      "added": 207,
+      "changed": 0,
+      "errors": []
+    },
     {
       "at": "2026-12-16T22:41:00.283Z",
       "ok": true,
@@ -2747,13 +2764,6 @@
     },
     {
       "at": "2026-12-02T11:11:53.774Z",
-      "ok": true,
-      "added": 189,
-      "changed": 0,
-      "errors": []
-    },
-    {
-      "at": "2026-12-01T12:22:29.211Z",
       "ok": true,
       "added": 189,
       "changed": 0,

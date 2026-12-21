@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:57:16.323Z",
+  "updatedAt": "2026-12-21T01:07:44.803Z",
   "events": [
     {
       "id": "seoul-autumn-festa-2026",
@@ -213,7 +213,7 @@
       "sourceUrl": "https://xikers.bstage.in/surveys/6ae95a430344b73bf3ec3e5c",
       "sourceName": "xikers 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-20T21:57:17.672Z",
+      "sourceLastCheckedAt": "2026-12-21T01:07:45.800Z",
       "sourceReachable": true
     },
     {
@@ -232,7 +232,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.056Z",
-      "sourceLastCheckedAt": "2026-12-20T21:57:17.672Z",
+      "sourceLastCheckedAt": "2026-12-21T01:07:45.800Z",
       "sourceReachable": true
     },
     {
@@ -267,7 +267,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-20T21:57:17.672Z",
+      "sourceLastCheckedAt": "2026-12-21T01:07:45.800Z",
       "sourceReachable": true
     },
     {
@@ -303,7 +303,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-20T21:57:17.672Z",
+      "sourceLastCheckedAt": "2026-12-21T01:07:45.800Z",
       "sourceReachable": true
     },
     {
@@ -322,7 +322,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-20T21:57:17.672Z",
+      "sourceLastCheckedAt": "2026-12-21T01:07:45.800Z",
       "sourceReachable": true
     },
     {
@@ -342,7 +342,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-20T21:57:17.672Z",
+      "sourceLastCheckedAt": "2026-12-21T01:07:45.800Z",
       "sourceReachable": true
     },
     {
@@ -361,7 +361,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-20T21:57:17.672Z",
+      "sourceLastCheckedAt": "2026-12-21T01:07:45.800Z",
       "sourceReachable": true
     },
     {
@@ -380,7 +380,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-20T21:57:17.672Z",
+      "sourceLastCheckedAt": "2026-12-21T01:07:45.800Z",
       "sourceReachable": true
     },
     {
@@ -399,7 +399,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/surveys/6ae88910c9ba517bd4fd462c",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-20T21:57:17.672Z",
+      "sourceLastCheckedAt": "2026-12-21T01:07:45.800Z",
       "sourceReachable": true
     },
     {
@@ -624,6 +624,22 @@
       "participation": "预约、购票或参与条件请查看原公告",
       "status": "confirmed",
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/n-flying-2026-live-once-upon-a-snowball",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-ken-2026-1x5-all-of-me-其他",
+      "date": "2026-12-24",
+      "endDate": "2026-12-25",
+      "artists": [
+        "KEN (VIXX)"
+      ],
+      "title": "KEN (VIXX) 2026 KEN CONCERT '1X5 : ALL OF ME'",
+      "type": "其他",
+      "venue": "XSCALA（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/ken-2026-1x5-all-of-me",
       "sourceName": "K-pop Today 条目（含来源）"
     },
     {
@@ -2547,6 +2563,16 @@
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/kim-kyu-jong-jung-ah-zenith-merry-christmas-to-you"
     },
     {
+      "id": "release-hong-jinyoung-jalhaesseoyo",
+      "date": "2026-12-21",
+      "artist": "HONG JIN YOUNG",
+      "release": "잘했어요",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/hong-jinyoung-jalhaesseoyo"
+    },
+    {
       "id": "release-moonbyul-bday-record-1222",
       "date": "2026-12-22",
       "artist": "玟星",
@@ -2593,12 +2619,19 @@
   "coverage": {
     "year": 2026,
     "months": 12,
-    "releaseCount": 190,
-    "activityCount": 31,
+    "releaseCount": 191,
+    "activityCount": 32,
     "source": "K-pop Today 结构化条目",
     "scopeNote": "公开来源无法保证覆盖需要登录的 Weverse、Fan Cafe、X 预录与站台公告"
   },
   "runs": [
+    {
+      "at": "2026-12-21T01:07:44.803Z",
+      "ok": true,
+      "added": 213,
+      "changed": 0,
+      "errors": []
+    },
     {
       "at": "2026-12-20T21:57:16.323Z",
       "ok": true,
@@ -2799,13 +2832,6 @@
       "at": "2026-12-12T02:54:42.397Z",
       "ok": true,
       "added": 197,
-      "changed": 0,
-      "errors": []
-    },
-    {
-      "at": "2026-12-11T09:40:42.954Z",
-      "ok": true,
-      "added": 193,
       "changed": 0,
       "errors": []
     }

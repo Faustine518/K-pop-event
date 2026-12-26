@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:12:35.473Z",
+  "updatedAt": "2026-12-26T02:25:10.433Z",
   "events": [
     {
       "id": "seoul-autumn-festa-2026",
@@ -213,7 +213,7 @@
       "sourceUrl": "https://xikers.bstage.in/surveys/6ae95a430344b73bf3ec3e5c",
       "sourceName": "xikers 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-25T22:12:36.268Z",
+      "sourceLastCheckedAt": "2026-12-26T02:25:11.654Z",
       "sourceReachable": true
     },
     {
@@ -232,7 +232,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.056Z",
-      "sourceLastCheckedAt": "2026-12-25T22:12:36.268Z",
+      "sourceLastCheckedAt": "2026-12-26T02:25:11.654Z",
       "sourceReachable": true
     },
     {
@@ -267,7 +267,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-25T22:12:36.268Z",
+      "sourceLastCheckedAt": "2026-12-26T02:25:11.654Z",
       "sourceReachable": true
     },
     {
@@ -303,7 +303,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-25T22:12:36.268Z",
+      "sourceLastCheckedAt": "2026-12-26T02:25:11.654Z",
       "sourceReachable": true
     },
     {
@@ -322,7 +322,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-25T22:12:36.268Z",
+      "sourceLastCheckedAt": "2026-12-26T02:25:11.654Z",
       "sourceReachable": true
     },
     {
@@ -342,7 +342,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-25T22:12:36.268Z",
+      "sourceLastCheckedAt": "2026-12-26T02:25:11.654Z",
       "sourceReachable": true
     },
     {
@@ -361,7 +361,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-25T22:12:36.268Z",
+      "sourceLastCheckedAt": "2026-12-26T02:25:11.654Z",
       "sourceReachable": true
     },
     {
@@ -380,7 +380,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-25T22:12:36.268Z",
+      "sourceLastCheckedAt": "2026-12-26T02:25:11.654Z",
       "sourceReachable": true
     },
     {
@@ -399,7 +399,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/surveys/6ae88910c9ba517bd4fd462c",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-25T22:12:36.268Z",
+      "sourceLastCheckedAt": "2026-12-26T02:25:11.654Z",
       "sourceReachable": true
     },
     {
@@ -2613,6 +2613,36 @@
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/ok-jin-wook-calling-you"
     },
     {
+      "id": "release-uspeer-2026-sarang-taryeong",
+      "date": "2026-12-25",
+      "artist": "USPEER",
+      "release": "사랑타령 (Narr.기안84)",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/uspeer-2026-sarang-taryeong"
+    },
+    {
+      "id": "release-hi-fi-unicorn-2026-dec-digital-single",
+      "date": "2026-12-25",
+      "artist": "Hi-Fi Un!corn",
+      "release": "What If You",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/hi-fi-unicorn-2026-dec-digital-single"
+    },
+    {
+      "id": "release-seola-2026-my-blind-spot",
+      "date": "2026-12-26",
+      "artist": "SEOLA",
+      "release": "사각지대",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/seola-2026-my-blind-spot"
+    },
+    {
       "id": "release-bae-jin-young-single-26",
       "date": "2026-12-29",
       "artist": "BAE JIN YOUNG",
@@ -2649,12 +2679,19 @@
   "coverage": {
     "year": 2026,
     "months": 12,
-    "releaseCount": 194,
+    "releaseCount": 197,
     "activityCount": 32,
     "source": "K-pop Today 结构化条目",
     "scopeNote": "公开来源无法保证覆盖需要登录的 Weverse、Fan Cafe、X 预录与站台公告"
   },
   "runs": [
+    {
+      "at": "2026-12-26T02:25:10.433Z",
+      "ok": true,
+      "added": 219,
+      "changed": 0,
+      "errors": []
+    },
     {
       "at": "2026-12-25T22:12:35.473Z",
       "ok": true,
@@ -2853,13 +2890,6 @@
     },
     {
       "at": "2026-12-19T11:46:31.903Z",
-      "ok": true,
-      "added": 211,
-      "changed": 0,
-      "errors": []
-    },
-    {
-      "at": "2026-12-19T05:46:08.212Z",
       "ok": true,
       "added": 211,
       "changed": 0,

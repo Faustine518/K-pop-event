@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:08:11.077Z",
+  "updatedAt": "2026-12-27T02:37:40.404Z",
   "events": [
     {
       "id": "seoul-autumn-festa-2026",
@@ -213,7 +213,7 @@
       "sourceUrl": "https://xikers.bstage.in/surveys/6ae95a430344b73bf3ec3e5c",
       "sourceName": "xikers 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-26T23:08:11.932Z",
+      "sourceLastCheckedAt": "2026-12-27T02:37:41.343Z",
       "sourceReachable": true
     },
     {
@@ -232,7 +232,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.056Z",
-      "sourceLastCheckedAt": "2026-12-26T23:08:11.932Z",
+      "sourceLastCheckedAt": "2026-12-27T02:37:41.343Z",
       "sourceReachable": true
     },
     {
@@ -267,7 +267,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-26T23:08:11.932Z",
+      "sourceLastCheckedAt": "2026-12-27T02:37:41.343Z",
       "sourceReachable": true
     },
     {
@@ -303,7 +303,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-26T23:08:11.932Z",
+      "sourceLastCheckedAt": "2026-12-27T02:37:41.343Z",
       "sourceReachable": true
     },
     {
@@ -322,7 +322,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-26T23:08:11.932Z",
+      "sourceLastCheckedAt": "2026-12-27T02:37:41.343Z",
       "sourceReachable": true
     },
     {
@@ -342,7 +342,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-26T23:08:11.932Z",
+      "sourceLastCheckedAt": "2026-12-27T02:37:41.343Z",
       "sourceReachable": true
     },
     {
@@ -361,7 +361,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-26T23:08:11.932Z",
+      "sourceLastCheckedAt": "2026-12-27T02:37:41.343Z",
       "sourceReachable": true
     },
     {
@@ -380,7 +380,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-26T23:08:11.932Z",
+      "sourceLastCheckedAt": "2026-12-27T02:37:41.343Z",
       "sourceReachable": true
     },
     {
@@ -399,7 +399,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/surveys/6ae88910c9ba517bd4fd462c",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-26T23:08:11.932Z",
+      "sourceLastCheckedAt": "2026-12-27T02:37:41.343Z",
       "sourceReachable": true
     },
     {
@@ -2633,6 +2633,26 @@
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/hi-fi-unicorn-2026-dec-digital-single"
     },
     {
+      "id": "release-triples-2026-lit-pop",
+      "date": "2026-12-25",
+      "artist": "tripleS",
+      "release": "Lit Pop",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/triples-2026-lit-pop"
+    },
+    {
+      "id": "release-hoshi-2026-tteokbokki",
+      "date": "2026-12-25",
+      "artist": "HOSHI",
+      "release": "TTEOKBOKKI",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/hoshi-2026-tteokbokki"
+    },
+    {
       "id": "release-seola-2026-my-blind-spot",
       "date": "2026-12-26",
       "artist": "SEOLA",
@@ -2679,12 +2699,19 @@
   "coverage": {
     "year": 2026,
     "months": 12,
-    "releaseCount": 197,
+    "releaseCount": 199,
     "activityCount": 32,
     "source": "K-pop Today 结构化条目",
     "scopeNote": "公开来源无法保证覆盖需要登录的 Weverse、Fan Cafe、X 预录与站台公告"
   },
   "runs": [
+    {
+      "at": "2026-12-27T02:37:40.404Z",
+      "ok": true,
+      "added": 221,
+      "changed": 0,
+      "errors": []
+    },
     {
       "at": "2026-12-26T23:08:11.077Z",
       "ok": true,
@@ -2883,13 +2910,6 @@
     },
     {
       "at": "2026-12-20T07:54:50.395Z",
-      "ok": true,
-      "added": 211,
-      "changed": 0,
-      "errors": []
-    },
-    {
-      "at": "2026-12-20T01:57:55.901Z",
       "ok": true,
       "added": 211,
       "changed": 0,

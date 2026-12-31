@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:56:20.797Z",
+  "updatedAt": "2026-12-31T21:18:27.556Z",
   "events": [
     {
       "id": "seoul-autumn-festa-2026",
@@ -213,7 +213,7 @@
       "sourceUrl": "https://xikers.bstage.in/surveys/6ae95a430344b73bf3ec3e5c",
       "sourceName": "xikers 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-31T14:56:21.892Z",
+      "sourceLastCheckedAt": "2026-12-31T21:18:28.353Z",
       "sourceReachable": true
     },
     {
@@ -232,7 +232,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.056Z",
-      "sourceLastCheckedAt": "2026-12-31T14:56:21.892Z",
+      "sourceLastCheckedAt": "2026-12-31T21:18:28.353Z",
       "sourceReachable": true
     },
     {
@@ -267,7 +267,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-31T14:56:21.892Z",
+      "sourceLastCheckedAt": "2026-12-31T21:18:28.353Z",
       "sourceReachable": true
     },
     {
@@ -303,7 +303,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-31T14:56:21.892Z",
+      "sourceLastCheckedAt": "2026-12-31T21:18:28.353Z",
       "sourceReachable": true
     },
     {
@@ -322,7 +322,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-31T14:56:21.892Z",
+      "sourceLastCheckedAt": "2026-12-31T21:18:28.353Z",
       "sourceReachable": true
     },
     {
@@ -342,7 +342,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2026-12-31T14:56:21.892Z",
+      "sourceLastCheckedAt": "2026-12-31T21:18:28.353Z",
       "sourceReachable": true
     },
     {
@@ -361,7 +361,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-31T14:56:21.892Z",
+      "sourceLastCheckedAt": "2026-12-31T21:18:28.353Z",
       "sourceReachable": true
     },
     {
@@ -380,7 +380,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-31T14:56:21.892Z",
+      "sourceLastCheckedAt": "2026-12-31T21:18:28.353Z",
       "sourceReachable": true
     },
     {
@@ -399,7 +399,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/surveys/6ae88910c9ba517bd4fd462c",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2026-12-31T14:56:21.892Z",
+      "sourceLastCheckedAt": "2026-12-31T21:18:28.353Z",
       "sourceReachable": true
     },
     {
@@ -688,6 +688,1238 @@
       "participation": "预约、购票或参与条件请查看原公告",
       "status": "confirmed",
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/nowz-1000days-fanmeeting",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-sf9-2027-awesome-stage-其他",
+      "date": "2027-01-01",
+      "endDate": "2027-01-02",
+      "artists": [
+        "SF9"
+      ],
+      "title": "SF9 2027 Awesome Stage [SF9]",
+      "type": "其他",
+      "venue": "KBS Arena（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/sf9-2027-awesome-stage",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-stray-kids-2027-run-it-seoul-special-其他",
+      "date": "2027-01-01",
+      "endDate": "2027-01-02",
+      "artists": [
+        "Stray Kids"
+      ],
+      "title": "Stray Kids RUN IT SEOUL SPECIAL",
+      "type": "其他",
+      "venue": "高尺巨蛋（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/stray-kids-2027-run-it-seoul-special",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-wonder-attack-2027-debut-showcase-dear-tomorrow-SC",
+      "date": "2027-01-04",
+      "endDate": "2027-01-04",
+      "artists": [
+        "WONDER ATTACK"
+      ],
+      "title": "WONDER ATTACK WONDER ATTACK DEBUT SHOWCASE 'DEAR TOMORROW'",
+      "type": "SC",
+      "venue": "Ilchi Art Hall（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/wonder-attack-2027-debut-showcase-dear-tomorrow",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-jay-b-2027-birthday-mini-fanmeeting-其他",
+      "date": "2027-01-06",
+      "endDate": "2027-01-06",
+      "artists": [
+        "林在范"
+      ],
+      "title": "林在范 2027 生日迷你粉丝见面会",
+      "type": "其他",
+      "venue": "首尔圈内（中选者单独邮件通知）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/jay-b-2027-birthday-mini-fanmeeting",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-onf-2027-city-of-onf-day-and-night-其他",
+      "date": "2027-01-09",
+      "endDate": "2027-01-10",
+      "artists": [
+        "ONF"
+      ],
+      "title": "ONF 2027 ONF CONCERT [CITY OF ONF : DAY and NIGHT]",
+      "type": "其他",
+      "venue": "KBS Arena（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/onf-2027-city-of-onf-day-and-night",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-jeong-yeonho-2027-trot-planet-其他",
+      "date": "2027-01-09",
+      "endDate": "2027-01-09",
+      "artists": [
+        "JEONG YEONHO"
+      ],
+      "title": "JEONG YEONHO Trot Planet 演唱会",
+      "type": "其他",
+      "venue": "延世大学百周年音乐厅（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/jeong-yeonho-2027-trot-planet",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-joo-hyun-mi-2027-gayo-baengnyeon-jecheon-其他",
+      "date": "2027-01-09",
+      "endDate": "2027-01-09",
+      "artists": [
+        "JOO HYUNMI"
+      ],
+      "title": "JOO HYUNMI 가요 백년을 노래하다 (歌谣百年)",
+      "type": "其他",
+      "venue": "堤川艺术殿堂大剧场（堤川）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/joo-hyun-mi-2027-gayo-baengnyeon-jecheon",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-zzone-2027-warning-zone-fanmeeting-其他",
+      "date": "2027-01-09",
+      "endDate": "2027-01-09",
+      "artists": [
+        "ZZONE"
+      ],
+      "title": "ZZONE ZZONE's Warning ZONE",
+      "type": "其他",
+      "venue": "Gurumare Theater（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/zzone-2027-warning-zone-fanmeeting",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-cha-woomin-2027-fanmeeting-written-by-take-3-其他",
+      "date": "2027-01-09",
+      "endDate": "2027-01-09",
+      "artists": [
+        "CHA WOOMIN"
+      ],
+      "title": "CHA WOOMIN 2027 粉丝见面会 [WRITTEN BY:TAKE 3]",
+      "type": "其他",
+      "venue": "Cube Convention Center（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/cha-woomin-2027-fanmeeting-written-by-take-3",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-haru-2027-trot-planet-其他",
+      "date": "2027-01-09",
+      "endDate": "2027-01-09",
+      "artists": [
+        "HARU"
+      ],
+      "title": "HARU Trot Planet 演唱会",
+      "type": "其他",
+      "venue": "延世大学百周年音乐厅（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/haru-2027-trot-planet",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-kai-2027-b-day-party-gomilparty-2-其他",
+      "date": "2027-01-12",
+      "endDate": "2027-01-12",
+      "artists": [
+        "KAI (EXO)"
+      ],
+      "title": "KAI (EXO) 2027 KAI B-day PARTY [곰일파티 2] (Gomil Party 2)",
+      "type": "其他",
+      "venue": "YES24 Live Hall（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kai-2027-b-day-party-gomilparty-2",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-nct-wish-2027-gocheok-into-the-wish-其他",
+      "date": "2027-01-15",
+      "endDate": "2027-01-16",
+      "artists": [
+        "NCT WISH"
+      ],
+      "title": "NCT WISH NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH'",
+      "type": "其他",
+      "venue": "高尺巨蛋（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/nct-wish-2027-gocheok-into-the-wish",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-lim-nayoung-2027-resignal-tokyo-seoul-其他",
+      "date": "2027-01-15",
+      "endDate": "2027-01-31",
+      "artists": [
+        "LIM NA YOUNG"
+      ],
+      "title": "LIM NA YOUNG 2027 NAYOUNG'S RE:SIGNAL IN TOKYO · IN SEOUL",
+      "type": "其他",
+      "venue": "AZABU BALLOON（东京）·CREAM LIVE ASAKUSA（东京）·H-STAGE（首尔弘大）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/lim-nayoung-2027-resignal-tokyo-seoul",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-taeyeon-2027-fly-in-seoul-其他",
+      "date": "2027-01-15",
+      "endDate": "2027-01-17",
+      "artists": [
+        "TAEYEON"
+      ],
+      "title": "TAEYEON F.L.Y. in Seoul",
+      "type": "其他",
+      "venue": "KSPO DOME（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/taeyeon-2027-fly-in-seoul",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-kim-wooseok-2027-fanmeeting-nice-to-woo-you-其他",
+      "date": "2027-01-16",
+      "endDate": "2027-01-16",
+      "artists": [
+        "Kim Woo-seok"
+      ],
+      "title": "Kim Woo-seok 2027 KIM WOOSEOK FANMEETING : Nice to WOO You",
+      "type": "其他",
+      "venue": "XSCALA（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kim-wooseok-2027-fanmeeting-nice-to-woo-you",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-kim-ji-won-2027-beijing-fanmeeting-其他",
+      "date": "2027-01-16",
+      "endDate": "2027-01-16",
+      "artists": [
+        "KIM JI WON"
+      ],
+      "title": "KIM JI WON 2027 KIM JI WON BEYOND THE WONEDERLAND IN BEIJING",
+      "type": "其他",
+      "venue": "北京（场馆未公布）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kim-ji-won-2027-beijing-fanmeeting",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-moonbyul-2027-hong-kong-fan-meeting-其他",
+      "date": "2027-01-16",
+      "endDate": "2027-01-16",
+      "artists": [
+        "玟星"
+      ],
+      "title": "玟星 2027 MOON BYUL FAN MEETING IN HONG KONG",
+      "type": "其他",
+      "venue": "富豪机场酒店宴会大厅（香港）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/moonbyul-2027-hong-kong-fan-meeting",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-younghoon-theboyz-2027-fanmeeting-其他",
+      "date": "2027-01-16",
+      "endDate": "2027-01-16",
+      "artists": [
+        "YOUNGHOON (THE BOYZ)"
+      ],
+      "title": "YOUNGHOON (THE BOYZ) 2027 粉丝见面会〈NOT GOODBYE, GOOD BAM〉",
+      "type": "其他",
+      "venue": "Blue Square 友利WON银行厅（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/younghoon-theboyz-2027-fanmeeting",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-lee-chaeyeon-2027-levitate-seoul-其他",
+      "date": "2027-01-16",
+      "endDate": "2027-01-17",
+      "artists": [
+        "LEE CHAEYEON"
+      ],
+      "title": "LEE CHAEYEON LEVITATE",
+      "type": "其他",
+      "venue": "YES24 Live Hall（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/lee-chaeyeon-2027-levitate-seoul",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-kiiras-2027-kuala-lumpur-fan-concert-其他",
+      "date": "2027-01-16",
+      "endDate": "2027-01-16",
+      "artists": [
+        "KIIRAS"
+      ],
+      "title": "KIIRAS KIIRAS 1st KUALA LUMPUR FAN CONCERT 2027",
+      "type": "其他",
+      "venue": "KLPAC Pentas 2（吉隆坡）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kiiras-2027-kuala-lumpur-fan-concert",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-dkb-2027-fan-meet-up-bb-saebokman-其他",
+      "date": "2027-01-17",
+      "endDate": "2027-01-17",
+      "artists": [
+        "DKB"
+      ],
+      "title": "DKB 2027 DKB FAN MEET-UP [BB 새.복.많] (BB Sae.Bok.Man·新年祝福)",
+      "type": "其他",
+      "venue": "Spigen Hall（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/dkb-2027-fan-meet-up-bb-saebokman",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-seong-jin-woo-2027-dakgogi-ajumma-其他",
+      "date": "2027-01-17",
+      "endDate": "2027-01-17",
+      "artists": [
+        "SEONG JIN WOO"
+      ],
+      "title": "SEONG JIN WOO 2027 콘서트 닭고기아줌마 (Dakgogi Ajumma（鸡肉大妈）)",
+      "type": "其他",
+      "venue": "Gurumare Theater（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/seong-jin-woo-2027-dakgogi-ajumma",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-artbeat-2027-first-fan-concert-其他",
+      "date": "2027-01-17",
+      "endDate": "2027-01-17",
+      "artists": [
+        "ARTBEAT"
+      ],
+      "title": "ARTBEAT ARTBEAT 1ST FAN CONCERT",
+      "type": "其他",
+      "venue": "Songhae Art Hall（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/artbeat-2027-first-fan-concert",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-alpha-drive-one-2027-allyz-basecamp-其他",
+      "date": "2027-01-17",
+      "endDate": "2027-01-17",
+      "artists": [
+        "ALPHA DRIVE ONE"
+      ],
+      "title": "ALPHA DRIVE ONE ALLYZ BASECAMP",
+      "type": "其他",
+      "venue": "COEX Artium 友利银行厅（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/alpha-drive-one-2027-allyz-basecamp",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-yooa-2027-asia-fanmeeting-tour-from-yooa-to-yooa-其他",
+      "date": "2027-01-17",
+      "endDate": "2027-02-27",
+      "artists": [
+        "YOOA"
+      ],
+      "title": "YOOA FROM YOOA, TO YOOA",
+      "type": "其他",
+      "venue": "Seongam Art Hall（首尔）·HANA SPACE（台北）·YTJ HALL（东京）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/yooa-2027-asia-fanmeeting-tour-from-yooa-to-yooa",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-baby-dont-cry-2027-japan-debut-showcase-SC",
+      "date": "2027-01-19",
+      "endDate": "2027-01-19",
+      "artists": [
+        "Baby DONT Cry"
+      ],
+      "title": "Baby DONT Cry JAPAN DEBUT SHOWCASE DAYBREAK",
+      "type": "SC",
+      "venue": "duo MUSIC EXCHANGE（东京涩谷）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/baby-dont-cry-2027-japan-debut-showcase",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-lee-han-bin-2027-dive-into-you-tokyo-其他",
+      "date": "2027-01-21",
+      "endDate": "2027-01-23",
+      "artists": [
+        "LEE HANBIN"
+      ],
+      "title": "LEE HANBIN DIVE INTO YOU",
+      "type": "其他",
+      "venue": "GRIT at Shibuya（东京）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/lee-han-bin-2027-dive-into-you-tokyo",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-ateez-2027-world-tour-zero-to-all-incheon-其他",
+      "date": "2027-01-22",
+      "endDate": "2027-01-24",
+      "artists": [
+        "ATEEZ"
+      ],
+      "title": "ATEEZ 2027 ATEEZ WORLD TOUR 'ZERO TO ALL'",
+      "type": "其他",
+      "venue": "仁川（场馆未公布）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/ateez-2027-world-tour-zero-to-all-incheon",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-epik-high-2027-kspo-dome-concert-其他",
+      "date": "2027-01-22",
+      "endDate": "2027-01-24",
+      "artists": [
+        "EPIK HIGH"
+      ],
+      "title": "EPIK HIGH 2027 EPIK HIGH 演唱会",
+      "type": "其他",
+      "venue": "KSPO DOME（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/epik-high-2027-kspo-dome-concert",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-kim-jae-joong-2027-jparty-real-seoul-其他",
+      "date": "2027-01-23",
+      "endDate": "2027-01-24",
+      "artists": [
+        "KIM JAE JOONG"
+      ],
+      "title": "KIM JAE JOONG J-Party 亚洲巡演演唱会〈RE:AL〉首尔",
+      "type": "其他",
+      "venue": "KBS Arena（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kim-jae-joong-2027-jparty-real-seoul",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-nowz-2027-welcome-now-macau-taipei-其他",
+      "date": "2027-01-23",
+      "endDate": "2027-01-30",
+      "artists": [
+        "NOWZ"
+      ],
+      "title": "NOWZ NOWZ, Welcome, NOW",
+      "type": "其他",
+      "venue": "G Box（澳门）·WESTAR（台北）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/nowz-2027-welcome-now-macau-taipei",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-fromis9-2027-second-fanmeeting-其他",
+      "date": "2027-01-23",
+      "endDate": "2027-01-24",
+      "artists": [
+        "fromis_9"
+      ],
+      "title": "fromis_9 FROMIS ON AIR : 朋友",
+      "type": "其他",
+      "venue": "庆熙大学和平殿堂（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/fromis9-2027-second-fanmeeting",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-ha-sung-woon-2027-see-you-again-tokyo-其他",
+      "date": "2027-01-23",
+      "endDate": "2027-01-23",
+      "artists": [
+        "河成云"
+      ],
+      "title": "河成云 2027 HA SUNG WOON FANMEETING 'See You Again' IN TOKYO",
+      "type": "其他",
+      "venue": "Hulic Hall Tokyo（东京）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/ha-sung-woon-2027-see-you-again-tokyo",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-kim-sung-kyu-2027-lv5-legacy-of-vows-seoul-其他",
+      "date": "2027-01-29",
+      "endDate": "2027-01-31",
+      "artists": [
+        "金圣圭"
+      ],
+      "title": "金圣圭 2027 KIMSUNGKYU 15th ANNIVERSARY [LV5 : LEGACY OF VOWS] IN SEOUL",
+      "type": "其他",
+      "venue": "奥林匹克公园奥林匹克厅（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kim-sung-kyu-2027-lv5-legacy-of-vows-seoul",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-ive-2027-show-what-i-am-encore-seoul-其他",
+      "date": "2027-01-29",
+      "endDate": "2027-01-31",
+      "artists": [
+        "IVE"
+      ],
+      "title": "IVE IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE",
+      "type": "其他",
+      "venue": "KSPO DOME（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/ive-2027-show-what-i-am-encore-seoul",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-kickflip-2027-kick-off-the-wall-seoul-其他",
+      "date": "2027-01-29",
+      "endDate": "2027-01-31",
+      "artists": [
+        "KickFlip"
+      ],
+      "title": "KickFlip 2027 KickFlip the 1st Tour <KICK OFF THE WALL> in SEOUL",
+      "type": "其他",
+      "venue": "KBS Arena（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kickflip-2027-kick-off-the-wall-seoul",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-new-theboyz-2027-fanmeeting-new-chapter-其他",
+      "date": "2027-01-30",
+      "endDate": "2027-01-30",
+      "artists": [
+        "NEW (THE BOYZ)"
+      ],
+      "title": "NEW (THE BOYZ) 2027 NEW FAN MEETING NEW Chapter [EP.1 Prologue]",
+      "type": "其他",
+      "venue": "Gabin Art Hall（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/new-theboyz-2027-fanmeeting-new-chapter",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-ahn-hyo-seop-2027-fanmeeting-in-orbit-其他",
+      "date": "2027-01-30",
+      "endDate": "2027-01-30",
+      "artists": [
+        "AHN HYO SEOP"
+      ],
+      "title": "AHN HYO SEOP In Orbit",
+      "type": "其他",
+      "venue": "世宗大学大洋厅（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/ahn-hyo-seop-2027-fanmeeting-in-orbit",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-evan-2027-everlasting-in-korea-其他",
+      "date": "2027-01-30",
+      "endDate": "2027-01-31",
+      "artists": [
+        "EVAN"
+      ],
+      "title": "EVAN EVERLASTING",
+      "type": "其他",
+      "venue": "Naver Arena at Inspire（仁川）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/evan-2027-everlasting-in-korea",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-lee-chang-sub-2027-onknown-seoul-其他",
+      "date": "2027-01-30",
+      "endDate": "2027-01-31",
+      "artists": [
+        "LEE CHANGSUB"
+      ],
+      "title": "LEE CHANGSUB Onknown",
+      "type": "其他",
+      "venue": "奖忠体育馆（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/lee-chang-sub-2027-onknown-seoul",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-jang-min-ho-2027-busan-concert-其他",
+      "date": "2027-01-30",
+      "endDate": "2027-01-31",
+      "artists": [
+        "Jang Min-ho"
+      ],
+      "title": "Jang Min-ho 2026-27 전국투어 콘서트 '호시절 : 호(好)캉스' - 부산 (2026-27全国巡演演唱会《好时光：好(好)假期》釜山)",
+      "type": "其他",
+      "venue": "KBS釜山厅（釜山）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/jang-min-ho-2027-busan-concert",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-jeonghan-joshua-2027-dreaming-busan-其他",
+      "date": "2027-01-30",
+      "endDate": "2027-01-31",
+      "artists": [
+        "JEONGHAN X JOSHUA"
+      ],
+      "title": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - BUSAN",
+      "type": "其他",
+      "venue": "BEXCO第一展览馆（釜山）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/jeonghan-joshua-2027-dreaming-busan",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-jin-seong-2027-jinseongshow-jinju-其他",
+      "date": "2027-01-30",
+      "endDate": "2027-01-30",
+      "artists": [
+        "JIN SEONG"
+      ],
+      "title": "JIN SEONG 单独脱口秀演唱会《Jinseong Show》- 晋州",
+      "type": "其他",
+      "venue": "庆南文化艺术会馆大剧场（晋州）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/jin-seong-2027-jinseongshow-jinju",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-kei-2027-little-planet-seoul-其他",
+      "date": "2027-01-30",
+      "endDate": "2027-01-30",
+      "artists": [
+        "KEI"
+      ],
+      "title": "KEI 2027 KEI'S FANMEET-UP IN SEOUL [LITTLE PLANET]",
+      "type": "其他",
+      "venue": "H-STAGE（首尔弘大）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kei-2027-little-planet-seoul",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-hong-ji-yun-2027-bok-ttuiwora-其他",
+      "date": "2027-01-30",
+      "endDate": "2027-01-31",
+      "artists": [
+        "HONG JIYUN"
+      ],
+      "title": "HONG JIYUN 복 띄워라 (Bok Ttuieora)",
+      "type": "其他",
+      "venue": "NOL剧场大学路 友利卡厅（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/hong-ji-yun-2027-bok-ttuiwora",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-miyeon-2027-fancon-this-is-my-scene-其他",
+      "date": "2027-01-31",
+      "endDate": "2027-01-31",
+      "artists": [
+        "MIYEON"
+      ],
+      "title": "MIYEON 2027 MIYEON FAN-CON [this is MY scene]",
+      "type": "其他",
+      "venue": "YES24 Live Hall（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/miyeon-2027-fancon-this-is-my-scene",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-joo-hyun-mi-2027-my-life-song-pyeongtaek-其他",
+      "date": "2027-01-31",
+      "endDate": "2027-01-31",
+      "artists": [
+        "JOO HYUNMI"
+      ],
+      "title": "JOO HYUNMI 내 인생의 노래 (我人生的歌)",
+      "type": "其他",
+      "venue": "平泽艺术中心大剧场（平泽）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/joo-hyun-mi-2027-my-life-song-pyeongtaek",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-zerobaseone-2027-world-tour-into-the-v-其他",
+      "date": "2027-02-05",
+      "endDate": "2027-02-07",
+      "artists": [
+        "ZEROBASEONE"
+      ],
+      "title": "ZEROBASEONE 2027 ZEROBASEONE WORLD TOUR [INTO THE V]",
+      "type": "其他",
+      "venue": "高丽大学华政体育馆（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/zerobaseone-2027-world-tour-into-the-v",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-wezag-2027-debut-showcase-zigzag-其他",
+      "date": "2027-02-06",
+      "endDate": "2027-02-06",
+      "artists": [
+        "WEZAG"
+      ],
+      "title": "WEZAG ZIGZAG : NO STRAIGHT LINE",
+      "type": "其他",
+      "venue": "Astra Live（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/wezag-2027-debut-showcase-zigzag",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-johnny-2027-b-day-party-celebration-center-3-其他",
+      "date": "2027-02-09",
+      "endDate": "2027-02-09",
+      "artists": [
+        "NCT 127"
+      ],
+      "title": "NCT 127 2027 JOHNNY B-day PARTY [Johnny's Celebration Center 3]",
+      "type": "其他",
+      "venue": "YES24 Live Hall（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/johnny-2027-b-day-party-celebration-center-3",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-miyeon-2027-fancon-tour-tokyo-macau-其他",
+      "date": "2027-02-11",
+      "endDate": "2027-02-20",
+      "artists": [
+        "MIYEON"
+      ],
+      "title": "MIYEON 2027 MIYEON FAN-CON TOUR [this is MY scene] - TOKYO · MACAU",
+      "type": "其他",
+      "venue": "丰洲PIT（东京）·百老汇剧院（澳门）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/miyeon-2027-fancon-tour-tokyo-macau",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-ahof-2027-japan-1st-fanmeeting-love-delivery-其他",
+      "date": "2027-02-11",
+      "endDate": "2027-02-18",
+      "artists": [
+        "AHOF"
+      ],
+      "title": "AHOF LOVE DELIVERY",
+      "type": "其他",
+      "venue": "Zepp Haneda（东京）·Zepp Osaka Bayside（大阪）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/ahof-2027-japan-1st-fanmeeting-love-delivery",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-an-sunghoon-jin-haesung-2027-twoman-show-seongnam-其他",
+      "date": "2027-02-13",
+      "endDate": "2027-02-13",
+      "artists": [
+        "AN SUNGHOON X JIN HAESEONG"
+      ],
+      "title": "AN SUNGHOON X JIN HAESEONG 演唱会《Two Man Show》 - 城南",
+      "type": "其他",
+      "venue": "城南艺术中心歌剧厅（城南）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/an-sunghoon-jin-haesung-2027-twoman-show-seongnam",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-lee-youngji-2027-world-tour-2-0-seoul-encore-其他",
+      "date": "2027-02-13",
+      "endDate": "2027-02-14",
+      "artists": [
+        "LEE YOUNGJI"
+      ],
+      "title": "LEE YOUNGJI LEE YOUNGJI WORLD TOUR <2.0> IN SEOUL ENCORE",
+      "type": "其他",
+      "venue": "奥林匹克公园奥林匹克厅（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/lee-youngji-2027-world-tour-2-0-seoul-encore",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-jin-seong-2027-jinseongshow-anseong-其他",
+      "date": "2027-02-13",
+      "endDate": "2027-02-13",
+      "artists": [
+        "JIN SEONG"
+      ],
+      "title": "JIN SEONG 单独脱口秀演唱会《Jinseong Show》- 安城",
+      "type": "其他",
+      "venue": "安城MatChum艺术厅大剧场（安城）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/jin-seong-2027-jinseongshow-anseong",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-heo-nam-jun-2027-final-lap-in-seoul-其他",
+      "date": "2027-02-13",
+      "endDate": "2027-02-14",
+      "artists": [
+        "HEO NAM JUN"
+      ],
+      "title": "HEO NAM JUN HEO's NEXT? Final Lap in SEOUL",
+      "type": "其他",
+      "venue": "KBS Arena（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/heo-nam-jun-2027-final-lap-in-seoul",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-kim-soo-hee-2027-uri-dasi-jeonju-其他",
+      "date": "2027-02-14",
+      "endDate": "2027-02-14",
+      "artists": [
+        "KIM SOO HEE"
+      ],
+      "title": "KIM SOO HEE 2027 Kim Soo-hee 全国巡演演唱会：我们再次，Kim Soo-hee - 全州",
+      "type": "其他",
+      "venue": "德津艺术会馆（全州）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kim-soo-hee-2027-uri-dasi-jeonju",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-lisa-2027-viva-la-lisa-macao-其他",
+      "date": "2027-02-20",
+      "endDate": "2027-02-21",
+      "artists": [
+        "LISA"
+      ],
+      "title": "LISA LISA 'VIVA LA LISA' IN MACAU",
+      "type": "其他",
+      "venue": "银河综艺馆（澳门）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/lisa-2027-viva-la-lisa-macao",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-taeyong-2027-ty-track-ii-pajang-其他",
+      "date": "2027-02-20",
+      "endDate": "2027-02-21",
+      "artists": [
+        "泰容"
+      ],
+      "title": "泰容 TY TRACK II – PA:JANG",
+      "type": "其他",
+      "venue": "奥林匹克公园 Ticketlink Live Arena（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/taeyong-2027-ty-track-ii-pajang",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-nouera-2027-world-tour-seoul-其他",
+      "date": "2027-02-21",
+      "endDate": "2027-02-21",
+      "artists": [
+        "NouerA"
+      ],
+      "title": "NouerA NouerA World Tour 2027 THE FUTURE IS NOW - Seoul",
+      "type": "其他",
+      "venue": "XSCALA（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/nouera-2027-world-tour-seoul",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-younite-2027-japan-connecting-flight-其他",
+      "date": "2027-02-21",
+      "endDate": "2027-02-21",
+      "artists": [
+        "YOUNITE"
+      ],
+      "title": "YOUNITE LODIENTA IN JAPAN : Rising 〈YOUNITE〉 ~CONNECTING FLIGHT~",
+      "type": "其他",
+      "venue": "MORI NO HALL 21（千叶）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/younite-2027-japan-connecting-flight",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-gang-jin-2027-gangjinshow-ansan-其他",
+      "date": "2027-02-27",
+      "endDate": "2027-02-27",
+      "artists": [
+        "KANG JIN"
+      ],
+      "title": "KANG JIN 单独脱口秀演唱会《Gangjin Show》- 安山",
+      "type": "其他",
+      "venue": "安山文化艺术殿堂 Haedoji 剧场（安山）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/gang-jin-2027-gangjinshow-ansan",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-kim-yong-bin-2027-donghaeng-busan-其他",
+      "date": "2027-02-27",
+      "endDate": "2027-02-28",
+      "artists": [
+        "Kim Yong-bin"
+      ],
+      "title": "Kim Yong-bin 全国巡演演唱会《同行》釜山场",
+      "type": "其他",
+      "venue": "BEXCO Auditorium（釜山）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kim-yong-bin-2027-donghaeng-busan",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-son-tae-jin-2027-bon-voyage-goyang-其他",
+      "date": "2027-02-27",
+      "endDate": "2027-02-28",
+      "artists": [
+        "SON TAEJIN"
+      ],
+      "title": "SON TAEJIN Bon Voyage - Goyang",
+      "type": "其他",
+      "venue": "高阳Aram Nuri Aram剧场（高阳）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/son-tae-jin-2027-bon-voyage-goyang",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-hebi-2027-first-concert-prologue-其他",
+      "date": "2027-02-27",
+      "endDate": "2027-02-28",
+      "artists": [
+        "Hebi"
+      ],
+      "title": "Hebi 2027 Hebi 1st CONCERT : PROLOGUE",
+      "type": "其他",
+      "venue": "奥林匹克公园奥林匹克厅（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/hebi-2027-first-concert-prologue",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-sf9-2027-zepp-live-japan-tenacity-其他",
+      "date": "2027-03-02",
+      "endDate": "2027-03-04",
+      "artists": [
+        "SF9"
+      ],
+      "title": "SF9 SF9 2027 ZEPP LIVE IN JAPAN ~TENACITY~",
+      "type": "其他",
+      "venue": "Zepp Namba(OSAKA)·KT Zepp Yokohama",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/sf9-2027-zepp-live-japan-tenacity",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-kiss-of-life-2027-fancon-tour-what-in-japan-其他",
+      "date": "2027-03-04",
+      "endDate": "2027-03-18",
+      "artists": [
+        "KISS OF LIFE"
+      ],
+      "title": "KISS OF LIFE KISS OF LIFE 2027 FANCON TOUR “WHAT!” IN JAPAN",
+      "type": "其他",
+      "venue": "Zepp Namba（大阪）·Zepp Fukuoka（福冈）·KT Zepp Yokohama（横滨）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kiss-of-life-2027-fancon-tour-what-in-japan",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-txt-2027-steal-the-wind-kaohsiung-其他",
+      "date": "2027-03-05",
+      "endDate": "2027-03-07",
+      "artists": [
+        "TOMORROW X TOGETHER"
+      ],
+      "title": "TOMORROW X TOGETHER STEAL THE WIND IN KAOHSIUNG",
+      "type": "其他",
+      "venue": "高雄巨蛋（高雄）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/txt-2027-steal-the-wind-kaohsiung",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-kim-gun-mo-35th-anniversary-live-tour-incheon-其他",
+      "date": "2027-03-06",
+      "endDate": "2027-03-06",
+      "artists": [
+        "KIM GUN MO"
+      ],
+      "title": "KIM GUN MO 35周年纪念巡回演唱会 - 仁川",
+      "type": "其他",
+      "venue": "仁川南洞体育馆（仁川）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/kim-gun-mo-35th-anniversary-live-tour-incheon",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-yesung-2027-about-the-ordinary-encore-seoul-其他",
+      "date": "2027-03-06",
+      "endDate": "2027-03-07",
+      "artists": [
+        "艺声"
+      ],
+      "title": "艺声 2027 YESUNG 10TH ANNIVERSARY TOUR ENCORE - ABOUT THE ORDINARY : I KEPT MY WORD, COULD YOU KEEP MY WORLD? IN SEOUL",
+      "type": "其他",
+      "venue": "YES24 Live Hall（首尔）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/yesung-2027-about-the-ordinary-encore-seoul",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-bts-2027-arirang-in-japan-其他",
+      "date": "2027-03-27",
+      "endDate": "2027-04-28",
+      "artists": [
+        "防弹少年团"
+      ],
+      "title": "防弹少年团 WORLD TOUR ‘ARIRANG’ IN JAPAN",
+      "type": "其他",
+      "venue": "札幌巨蛋・东京 MUFG体育场（国立竞技场）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/bts-2027-arirang-in-japan",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-enhypen-2027-blood-saga-abu-dhabi-其他",
+      "date": "2027-04-02",
+      "endDate": "2027-04-02",
+      "artists": [
+        "ENHYPEN"
+      ],
+      "title": "ENHYPEN BLOOD SAGA IN ABU DHABI",
+      "type": "其他",
+      "venue": "Etihad Arena（阿布扎比）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/enhypen-2027-blood-saga-abu-dhabi",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-babymonster-2027-choom-kaohsiung-encore-其他",
+      "date": "2027-04-29",
+      "endDate": "2027-04-30",
+      "artists": [
+        "BABYMONSTER"
+      ],
+      "title": "BABYMONSTER 2026-27 BABYMONSTER WORLD TOUR [CHOOM] - KAOHSIUNG ENCORE",
+      "type": "其他",
+      "venue": "高雄巨蛋（高雄）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/babymonster-2027-choom-kaohsiung-encore",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-ateez-2027-zero-to-all-tokyo-dome-其他",
+      "date": "2027-05-12",
+      "endDate": "2027-05-13",
+      "artists": [
+        "ATEEZ"
+      ],
+      "title": "ATEEZ 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN TOKYO DOME",
+      "type": "其他",
+      "venue": "东京巨蛋",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/ateez-2027-zero-to-all-tokyo-dome",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-misamo-2027-live-tour-japan-其他",
+      "date": "2027-05-25",
+      "endDate": "2027-07-01",
+      "artists": [
+        "MISAMO"
+      ],
+      "title": "MISAMO MISAMO LIVE TOUR 2027",
+      "type": "其他",
+      "venue": "福冈海洋会展中心A馆·爱知Kuroko-kun Hall·大阪京瓷巨蛋·东京巨蛋",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/misamo-2027-live-tour-japan",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-boynextdoor-knock-on-vol2-final-incheon-其他",
+      "date": "2027-05-29",
+      "endDate": "2027-05-30",
+      "artists": [
+        "BOYNEXTDOOR"
+      ],
+      "title": "BOYNEXTDOOR TOUR “KNOCK ON Vol.2” FINAL",
+      "type": "其他",
+      "venue": "仁川文鹤竞技场主体育场（仁川）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/boynextdoor-knock-on-vol2-final-incheon",
+      "sourceName": "K-pop Today 条目（含来源）"
+    },
+    {
+      "id": "event-ive-2027-mufg-stadium-tokyo-其他",
+      "date": "2027-07-03",
+      "endDate": "2027-07-04",
+      "artists": [
+        "IVE"
+      ],
+      "title": "IVE IVE MUFG STADIUM CONCERT",
+      "type": "其他",
+      "venue": "东京 MUFG体育场（国立竞技场）",
+      "city": "韩国",
+      "participation": "预约、购票或参与条件请查看原公告",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/ive-2027-mufg-stadium-tokyo",
       "sourceName": "K-pop Today 条目（含来源）"
     }
   ],
@@ -2691,6 +3923,246 @@
       "artistKind": "group",
       "status": "confirmed",
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/modyssey-2026-winter-name"
+    },
+    {
+      "id": "release-jeongmin-boyfriend-2027-silent-blue",
+      "date": "2027-01-02",
+      "artist": "JEONGMIN (BOYFRIEND)",
+      "release": "Silent Blue",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/jeongmin-boyfriend-2027-silent-blue"
+    },
+    {
+      "id": "release-super-junior-dne-the-15-15-part-1",
+      "date": "2027-01-04",
+      "artist": "SUPER JUNIOR-D&E",
+      "release": "THE 15/15 Part 1",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/super-junior-dne-the-15-15-part-1"
+    },
+    {
+      "id": "release-iu-2027-unknown-person",
+      "date": "2027-01-04",
+      "artist": "IU",
+      "release": "Unknown Person",
+      "type": "发行",
+      "artistKind": "solo",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/iu-2027-unknown-person"
+    },
+    {
+      "id": "release-wonder-attack-dear-tomorrow",
+      "date": "2027-01-04",
+      "artist": "WONDER ATTACK",
+      "release": "DEAR TOMORROW",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/wonder-attack-dear-tomorrow"
+    },
+    {
+      "id": "release-the-wind-2027-second-wind-the-wind-sound",
+      "date": "2027-01-05",
+      "artist": "THE WIND",
+      "release": "Second Wind : The Wind Sound",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/the-wind-2027-second-wind-the-wind-sound"
+    },
+    {
+      "id": "release-nouera-toast",
+      "date": "2027-01-06",
+      "artist": "NouerA",
+      "release": "TOAST",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/nouera-toast"
+    },
+    {
+      "id": "release-ovus-2027-one-voice-unified-sound",
+      "date": "2027-01-11",
+      "artist": "OVUS",
+      "release": "One Voice, Unified Sound",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/ovus-2027-one-voice-unified-sound"
+    },
+    {
+      "id": "release-onf-2027-nocturne",
+      "date": "2027-01-11",
+      "artist": "ONF",
+      "release": "NOCTURNE",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/onf-2027-nocturne"
+    },
+    {
+      "id": "release-yoon-san-ha-special-single-2027",
+      "date": "2027-01-12",
+      "artist": "尹产贺",
+      "release": "SUN & GLOVES",
+      "type": "发行",
+      "artistKind": "solo",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/yoon-san-ha-special-single-2027"
+    },
+    {
+      "id": "release-aen-telepathy-first-single",
+      "date": "2027-01-13",
+      "artist": "AEN",
+      "release": "TELEPATHY",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/aen-telepathy-first-single"
+    },
+    {
+      "id": "release-lee-han-bin-first-digital-single",
+      "date": "2027-01-15",
+      "artist": "LEE HANBIN",
+      "release": "DIVE INTO YOU",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/lee-han-bin-first-digital-single"
+    },
+    {
+      "id": "release-atheart-2nd-mini-dear-eve",
+      "date": "2027-01-18",
+      "artist": "AtHeart",
+      "release": "Dear. Eve",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/atheart-2nd-mini-dear-eve"
+    },
+    {
+      "id": "release-zerobaseone-fine-control",
+      "date": "2027-01-18",
+      "artist": "ZEROBASEONE",
+      "release": "Fine Control",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/zerobaseone-fine-control"
+    },
+    {
+      "id": "release-cutie-street-2027-dugeun-ddugeun",
+      "date": "2027-01-18",
+      "artist": "CUTIE STREET",
+      "release": "두근뚜근?",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/cutie-street-2027-dugeun-ddugeun"
+    },
+    {
+      "id": "release-pippp-pink-aurora",
+      "date": "2027-01-18",
+      "artist": "PIPPP",
+      "release": "PINK AURORA",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/pippp-pink-aurora"
+    },
+    {
+      "id": "release-lee-know-know",
+      "date": "2027-01-19",
+      "artist": "LEE KNOW",
+      "release": "KNOW",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/lee-know-know"
+    },
+    {
+      "id": "release-baby-dont-cry-japan-debut-daybreak-replay",
+      "date": "2027-01-20",
+      "artist": "Baby DONT Cry",
+      "release": "DAYBREAK/Replay",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/baby-dont-cry-japan-debut-daybreak-replay"
+    },
+    {
+      "id": "release-xikers-japan-3rd-single-joy",
+      "date": "2027-01-20",
+      "artist": "xikers",
+      "release": "JOY!",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/xikers-japan-3rd-single-joy"
+    },
+    {
+      "id": "release-eric-2027-the-energy-part-1",
+      "date": "2027-01-21",
+      "artist": "ERIC (THE BOYZ)",
+      "release": "THE ENERGY PART.1",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/eric-2027-the-energy-part-1"
+    },
+    {
+      "id": "release-choi-soo-ho-2027-solace",
+      "date": "2027-01-21",
+      "artist": "CHOI SOO HO",
+      "release": "SOLACE",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/choi-soo-ho-2027-solace"
+    },
+    {
+      "id": "release-ateez-japan-6th-single-aim-for-more",
+      "date": "2027-02-10",
+      "artist": "ATEEZ",
+      "release": "AIM FOR MORE",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/ateez-japan-6th-single-aim-for-more"
+    },
+    {
+      "id": "release-sf9-tenacity-japan-special-edition",
+      "date": "2027-02-17",
+      "artist": "SF9",
+      "release": "TENACITY -Japan Special Edition-",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/sf9-tenacity-japan-special-edition"
+    },
+    {
+      "id": "release-lightsum-2027-japan-2nd-mini-new-days",
+      "date": "2027-03-17",
+      "artist": "LIGHTSUM",
+      "release": "NEW DAYS",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/lightsum-2027-japan-2nd-mini-new-days"
+    },
+    {
+      "id": "release-jisoo-blur",
+      "date": "2027-04-02",
+      "artist": "JISOO",
+      "release": "blur",
+      "type": "发行",
+      "artistKind": "solo",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/jisoo-blur"
     }
   ],
   "candidates": [],
@@ -2707,14 +4179,21 @@
     ]
   },
   "coverage": {
-    "year": 2026,
+    "year": 2027,
     "months": 12,
-    "releaseCount": 200,
-    "activityCount": 32,
+    "releaseCount": 224,
+    "activityCount": 109,
     "source": "K-pop Today 结构化条目",
     "scopeNote": "公开来源无法保证覆盖需要登录的 Weverse、Fan Cafe、X 预录与站台公告"
   },
   "runs": [
+    {
+      "at": "2026-12-31T21:18:27.556Z",
+      "ok": true,
+      "added": 101,
+      "changed": 0,
+      "errors": []
+    },
     {
       "at": "2026-12-31T14:56:20.797Z",
       "ok": true,
@@ -2913,13 +4392,6 @@
     },
     {
       "at": "2026-12-24T12:50:21.108Z",
-      "ok": true,
-      "added": 215,
-      "changed": 0,
-      "errors": []
-    },
-    {
-      "at": "2026-12-24T05:42:16.252Z",
       "ok": true,
       "added": 215,
       "changed": 0,

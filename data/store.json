@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:44:51.714Z",
+  "updatedAt": "2027-01-02T03:44:10.458Z",
   "events": [
     {
       "id": "seoul-autumn-festa-2026",
@@ -213,7 +213,7 @@
       "sourceUrl": "https://xikers.bstage.in/surveys/6ae95a430344b73bf3ec3e5c",
       "sourceName": "xikers 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2027-01-01T23:44:52.767Z",
+      "sourceLastCheckedAt": "2027-01-02T03:44:11.207Z",
       "sourceReachable": true
     },
     {
@@ -232,7 +232,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.056Z",
-      "sourceLastCheckedAt": "2027-01-01T23:44:52.767Z",
+      "sourceLastCheckedAt": "2027-01-02T03:44:11.207Z",
       "sourceReachable": true
     },
     {
@@ -267,7 +267,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2027-01-01T23:44:52.767Z",
+      "sourceLastCheckedAt": "2027-01-02T03:44:11.207Z",
       "sourceReachable": true
     },
     {
@@ -303,7 +303,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2027-01-01T23:44:52.767Z",
+      "sourceLastCheckedAt": "2027-01-02T03:44:11.207Z",
       "sourceReachable": true
     },
     {
@@ -322,7 +322,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2027-01-01T23:44:52.767Z",
+      "sourceLastCheckedAt": "2027-01-02T03:44:11.207Z",
       "sourceReachable": true
     },
     {
@@ -342,7 +342,7 @@
       "status": "confirmed",
       "sourceName": "Weverse 艺人官方公告",
       "lastVerifiedAt": "2026-11-05T09:33:03.069Z",
-      "sourceLastCheckedAt": "2027-01-01T23:44:52.767Z",
+      "sourceLastCheckedAt": "2027-01-02T03:44:11.207Z",
       "sourceReachable": true
     },
     {
@@ -361,7 +361,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2027-01-01T23:44:52.767Z",
+      "sourceLastCheckedAt": "2027-01-02T03:44:11.207Z",
       "sourceReachable": true
     },
     {
@@ -380,7 +380,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/tag/%ED%8C%AC%ED%81%B4%EB%9F%BD%EC%84%9D",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告列表",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2027-01-01T23:44:52.767Z",
+      "sourceLastCheckedAt": "2027-01-02T03:44:11.207Z",
       "sourceReachable": true
     },
     {
@@ -399,7 +399,7 @@
       "sourceUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/surveys/6ae88910c9ba517bd4fd462c",
       "sourceName": "ZEROBASEONE Mnet Plus 官方公告",
       "lastVerifiedAt": "2026-11-05T09:48:49.057Z",
-      "sourceLastCheckedAt": "2027-01-01T23:44:52.767Z",
+      "sourceLastCheckedAt": "2027-01-02T03:44:11.207Z",
       "sourceReachable": true
     },
     {
@@ -4143,6 +4143,16 @@
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/lee-know-know"
     },
     {
+      "id": "release-hi-fi-unicorn-2027-melting-for-you",
+      "date": "2027-01-19",
+      "artist": "Hi-Fi Un!corn",
+      "release": "Melting For You",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/hi-fi-unicorn-2027-melting-for-you"
+    },
+    {
       "id": "release-baby-dont-cry-japan-debut-daybreak-replay",
       "date": "2027-01-20",
       "artist": "Baby DONT Cry",
@@ -4203,6 +4213,16 @@
       "sourceUrl": "https://k-poptoday.com/zh-hans/item/sf9-tenacity-japan-special-edition"
     },
     {
+      "id": "release-hi-fi-unicorn-2027-miminari-japan-single",
+      "date": "2027-03-10",
+      "artist": "Hi-Fi Un!corn",
+      "release": "MIMINARI",
+      "type": "发行",
+      "artistKind": "group",
+      "status": "confirmed",
+      "sourceUrl": "https://k-poptoday.com/zh-hans/item/hi-fi-unicorn-2027-miminari-japan-single"
+    },
+    {
       "id": "release-lightsum-2027-japan-2nd-mini-new-days",
       "date": "2027-03-17",
       "artist": "LIGHTSUM",
@@ -4239,12 +4259,19 @@
   "coverage": {
     "year": 2027,
     "months": 12,
-    "releaseCount": 225,
+    "releaseCount": 227,
     "activityCount": 112,
     "source": "K-pop Today 结构化条目",
     "scopeNote": "公开来源无法保证覆盖需要登录的 Weverse、Fan Cafe、X 预录与站台公告"
   },
   "runs": [
+    {
+      "at": "2027-01-02T03:44:10.458Z",
+      "ok": true,
+      "added": 107,
+      "changed": 0,
+      "errors": []
+    },
     {
       "at": "2027-01-01T23:44:51.714Z",
       "ok": true,
@@ -4443,13 +4470,6 @@
     },
     {
       "at": "2026-12-25T17:39:14.574Z",
-      "ok": true,
-      "added": 216,
-      "changed": 0,
-      "errors": []
-    },
-    {
-      "at": "2026-12-25T10:59:51.924Z",
       "ok": true,
       "added": 216,
       "changed": 0,
